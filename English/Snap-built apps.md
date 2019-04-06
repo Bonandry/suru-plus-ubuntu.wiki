@@ -7,7 +7,7 @@ To solve it, please follow the instructions:
 ```bash
 # Copy all desktop files of all snap-built apps to "~/.local/share/applications"
 sudo cp /var/lib/snapd/desktop/applications/*.desktop ~/.local/share/applications
-# To de-sudo the files
+# To make the files publically accessible
 sudo chmod -R 777 ~/.local/share/applications
 # To remove the duplicates
 sudo rm /var/lib/snapd/desktop/applications/*.desktop

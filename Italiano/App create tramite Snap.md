@@ -7,7 +7,7 @@ Per risolverlo, segui le istruzioni:
 ```bash
 # Copia tutti i file di configurazione di desktop di tutte le app create tramite Snap per la "~/.local/share/applications"
 sudo cp /var/lib/snapd/desktop/applications/*.desktop ~/.local/share/applications
-# To de-sudo the files
+# Per rendere pubblicamente accessibili i file
 sudo chmod -R 777 ~/.local/share/applications
 # Per rimuovere i duplicati
 sudo rm /var/lib/snapd/desktop/applications/*.desktop
