@@ -1,2 +1,0 @@
-## Install via CLI
-### GTK
