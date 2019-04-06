@@ -21,8 +21,8 @@
    6. [Do you support non-GNOME distros?](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Do-you-support-non-GNOME-distros%3F)
 5. [Report](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Report)
 6. [Contribution](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Contributing)
-7. [Authors and Contributors]()
-8. [Changelog]()
+7. [Authors and Contributors](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Authors-and-Contributors)
+8. [Changelog](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Changelog)
 </details>
 
 <details>
@@ -46,6 +46,6 @@
     6. [Supporti distribuzioni non-GNOME?](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Supporti-distribuzioni-non-GNOME%3F)
 5. [Rapporto](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Rapporto)
 6. [Contributo](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Contributo)
-7. [Autori e Collaboratori]()
-8. [Registri delle Modifiche]()
+7. [Autori e Collaboratori](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Autori-e-Collaboratori)
+8. [Registri delle Modifiche](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Registri-delle-modifiche)
 </details>
