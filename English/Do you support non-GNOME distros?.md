@@ -1,0 +1,1 @@
+No, I do not. If I will add something else to this icons theme, it will increase bugs, ugliness in KDE and archive size. I would not like to work with fixing the bugs and to have headache. You must consider the alternative icons theme: [@gusbemacbe](https://github.com/gusbemacbe)'s [Suru++ 25](https://github.com/gusbemacbe/suru-plus). 

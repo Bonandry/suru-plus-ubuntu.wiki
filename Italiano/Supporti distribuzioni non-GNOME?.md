@@ -1,0 +1,1 @@
+No, non sopporterò. Se aggiungo qualcos'altra a questo tema di icone, aumenterà i *bug*, la bruttezza in KDE e la dimensione dell'archivio. Non mi piacerebbe lavorare con i *bugs* e avere mal di testa. Devi considerare l'alternativo tema di icone: [Suru++ 25](https://github.com/gusbemacbe/suru-plus) di [@gusbemacbe](https://github.com/gusbemacbe).
