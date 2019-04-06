@@ -19,7 +19,7 @@
    4. [Unattractive icons of Bluetooth Manager, Gigolo, Network Wifi, etc.](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Unattractive-icons-of-Bluetooth-Manager,-Gigolo,-Network-Wifi,-etc.)
    5. [Unrecognised and ugly icons (Okular, etc.)](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Unrecognised-and-ugly-icons-(Okular,-etc.))
    6. [Do you support non-GNOME distros?](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Do-you-support-non-GNOME-distros%3F)
-5. Report
+5. [Report](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Report)
 6. Contribution
 </details>
 
@@ -42,6 +42,6 @@
     4. [Icone non attraenti di Bluetooth Manager, Gigolo, Network Wifi, ecc.](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Icone-non-attraenti-di-Bluetooth-Manager,-Gigolo,-Network-Wifi,-ecc.)
     5. [Icone non riconosciute e brutte (Okular, ecc.)](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Icone-non-riconosciute-e-brutte-(Okular,-ecc.))
     6. [Supporti distribuzioni non-GNOME?](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Supporti-distribuzioni-non-GNOME%3F)
-5. Rapporto
+5. [Rapporto](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Rapporto)
 6. Contributo
 </details>
