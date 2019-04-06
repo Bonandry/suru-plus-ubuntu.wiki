@@ -11,7 +11,7 @@
    4. [Uninstall](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Uninstall)
 3. Unknown bugs
    1. [Snap-built apps](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Snap-built-apps)
-   2. [AppImage-built apps]()
+   2. [AppImage-built apps](https://github.com/Bonandry/suru-plus-ubuntu/wiki/AppImage-built-apps)
    3. Hardcoded application icons with ugly name
    4. Unattractive icons of Bluetooth Manager, Gigolo, Network Wifi, etc.
    5. Unrecognised and ugly icons
@@ -32,7 +32,7 @@
    4. [Disinstallazione](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Disinstallazione)
 3. Bug bene conosciuti e sconosciuti
     1. [App create tramite Snap](https://github.com/Bonandry/suru-plus-ubuntu/wiki/App-create-tramite-Snap)
-    2. [App create tramite AppImage]()
+    2. [App create tramite AppImage](https://github.com/Bonandry/suru-plus-ubuntu/wiki/App-create-tramite-AppImage)
     3. Icone delle applicazioni predefinite con un nome brutto
     4. Icone non attraenti di Bluetooth Manager, Gigolo, Network Wifi, ecc.
     5. Icone non riconosciute e brutte

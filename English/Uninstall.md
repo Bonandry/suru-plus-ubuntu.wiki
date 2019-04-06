@@ -2,4 +2,4 @@ It will uninstall automatically and independently of the distribution and also o
 
 ```
 wget -qO- https://raw.githubusercontent.com/gusbemacbe/suru-plus-ubuntu/master/install.sh | env uninstall=true sh
-```directory
+```
