@@ -4,32 +4,40 @@
     <summary>English</summary>
 
 1. [Table of Contents](https://github.com/Bonandry/suru-plus-ubuntu/wiki)
-2. [Installing with CLI](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Installing-with-CLI)
-   1. [For Lubuntu users](https://github.com/Bonandry/suru-plus-ubuntu/wiki/For-Lubuntu-users)
-   2. [For non-Ubuntu and non-GNOME users](https://github.com/Bonandry/suru-plus-ubuntu/wiki/For-non-Ubuntu-and-non-GNOME-users)
-3. [Global Object](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Global-Hyphenopoly-Object)
-    1. [Setup](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Setup)
-    2. [Events](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Events)
-    3. [Hyphenators](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Hyphenators)
-4. [Special use cases](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Special-use-cases)
-5. [Incorrect Hyphenation](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Coping-with-hyphenation-errors)
-6. [dev tools](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Usage-of-devDependencies)
-7. [node module](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Node-Module)
+2. Installing
+   1. [Installing with CLI](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Installing-with-CLI)
+   2. [For Lubuntu users](https://github.com/Bonandry/suru-plus-ubuntu/wiki/For-Lubuntu-users)
+   3. [For non-Ubuntu and non-GNOME users](https://github.com/Bonandry/suru-plus-ubuntu/wiki/For-non-Ubuntu-and-non-GNOME-users)
+   4. [Uninstall]()
+3. Unknown bugs
+   1. Snap-built apps
+   2. AppImage-built apps
+   3. Hardcoded application icons with ugly name
+   4. Unattractive icons of Bluetooth Manager, Gigolo, Network Wifi, etc.
+   5. Unrecognised and ugly icons
+      1. Okular icon and other icons
+   6. Do you support non-GNOME distros?
+4. Report
+5. Contribution
 </details>
 
 <details>
     <summary>Italiano</summary>
 
 1. [Sommario](https://github.com/Bonandry/suru-plus-ubuntu/wiki)
-2. [Installazione con il CLI](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Installazione-con-il-CLI)
-   1. [Per gli utenti di Lubuntu](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Per-gli-utenti-di-Lubuntu)
-   2. [Per gli utenti non-Ubuntu e non-GNOME](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Per-gli-utenti-non-Ubuntu-e-non-GNOME)
-3. [Global Object](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Global-Hyphenopoly-Object)
-    1. [Setup](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Setup)
-    2. [Events](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Events)
-    3. [Hyphenators](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Hyphenators)
-4. [Special use cases](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Special-use-cases)
-5. [Incorrect Hyphenation](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Coping-with-hyphenation-errors)
-6. [dev tools](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Usage-of-devDependencies)
-7. [node module](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Node-Module)
+2. Installazione
+   1. [Installazione con il CLI](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Installazione-con-il-CLI)
+   2. [Per gli utenti di Lubuntu](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Per-gli-utenti-di-Lubuntu)
+   3. [Per gli utenti non-Ubuntu e non-GNOME](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Per-gli-utenti-non-Ubuntu-e-non-GNOME)
+   4. [Disinstallazione]()
+3. Bug bene conosciuti e sconosciuti
+    1. App create a Snap
+    2. App di AppImage
+    3. Icone delle applicazioni predefinite con un nome brutto
+    4. Icone non attraenti di Bluetooth Manager, Gigolo, Network Wifi, ecc.
+    5. Icone non riconosciute e brutte
+       1. Icona Okular e altre icone
+    6. Supporti distribuzioni non-GNOME?
+4. Rapporto
+5. Contributo
 </details>
