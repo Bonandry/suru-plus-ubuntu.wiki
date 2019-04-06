@@ -15,4 +15,4 @@ You'll find most of necessary entries for the icon request in a app's desktop fi
 - Webpage (optional)
 - Original Icon
 
-Upload (or just drag and drop) the original app icon below
+Upload (or just drag and drop) the original app icon below.
