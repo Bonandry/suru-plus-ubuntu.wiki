@@ -1,1 +1,0 @@
-Because the desktop files use the 16px icons of `actions`, `mimetypes`, `panel` and `places` and not the icons of `apps` and `categories`. Therefore, you need to change manually the **generic icon names** in the desktop files to catch the icons of `apps`.
