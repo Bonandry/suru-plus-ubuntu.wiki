@@ -3,29 +3,29 @@
 <details>
     <summary>English</summary>
 
-1. [TOC](https://github.com/mnater/Hyphenopoly/wiki)
-2. [Deploy](https://github.com/mnater/Hyphenopoly/wiki/Download,-install-and-setup-for-deployment)
-3. [Global Object](https://github.com/mnater/Hyphenopoly/wiki/Global-Hyphenopoly-Object)
-    1. [Setup](https://github.com/mnater/Hyphenopoly/wiki/Setup)
-    2. [Events](https://github.com/mnater/Hyphenopoly/wiki/Events)
-    3. [Hyphenators](https://github.com/mnater/Hyphenopoly/wiki/Hyphenators)
-4. [Special use cases](https://github.com/mnater/Hyphenopoly/wiki/Special-use-cases)
-5. [Incorrect Hyphenation](https://github.com/mnater/Hyphenopoly/wiki/Coping-with-hyphenation-errors)
-6. [dev tools](https://github.com/mnater/Hyphenopoly/wiki/Usage-of-devDependencies)
-7. [node module](https://github.com/mnater/Hyphenopoly/wiki/Node-Module)
+1. [Table of Contents](https://github.com/Bonandry/suru-plus-ubuntu/wiki)
+2. [Installing with CLI](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Download,-install-and-setup-for-deployment)
+3. [Global Object](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Global-Hyphenopoly-Object)
+    1. [Setup](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Setup)
+    2. [Events](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Events)
+    3. [Hyphenators](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Hyphenators)
+4. [Special use cases](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Special-use-cases)
+5. [Incorrect Hyphenation](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Coping-with-hyphenation-errors)
+6. [dev tools](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Usage-of-devDependencies)
+7. [node module](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Node-Module)
 </details>
 
 <details>
     <summary>Italiano</summary>
 
-1. [TOC](https://github.com/mnater/Hyphenopoly/wiki)
-2. [Deploy](https://github.com/mnater/Hyphenopoly/wiki/Download,-install-and-setup-for-deployment)
-3. [Global Object](https://github.com/mnater/Hyphenopoly/wiki/Global-Hyphenopoly-Object)
-    1. [Setup](https://github.com/mnater/Hyphenopoly/wiki/Setup)
-    2. [Events](https://github.com/mnater/Hyphenopoly/wiki/Events)
-    3. [Hyphenators](https://github.com/mnater/Hyphenopoly/wiki/Hyphenators)
-4. [Special use cases](https://github.com/mnater/Hyphenopoly/wiki/Special-use-cases)
-5. [Incorrect Hyphenation](https://github.com/mnater/Hyphenopoly/wiki/Coping-with-hyphenation-errors)
-6. [dev tools](https://github.com/mnater/Hyphenopoly/wiki/Usage-of-devDependencies)
-7. [node module](https://github.com/mnater/Hyphenopoly/wiki/Node-Module)
+1. [Sommario](https://github.com/Bonandry/suru-plus-ubuntu/wiki)
+2. [Installazione con il CLI](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Download,-install-and-setup-for-deployment)
+3. [Global Object](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Global-Hyphenopoly-Object)
+    1. [Setup](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Setup)
+    2. [Events](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Events)
+    3. [Hyphenators](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Hyphenators)
+4. [Special use cases](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Special-use-cases)
+5. [Incorrect Hyphenation](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Coping-with-hyphenation-errors)
+6. [dev tools](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Usage-of-devDependencies)
+7. [node module](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Node-Module)
 </details>
