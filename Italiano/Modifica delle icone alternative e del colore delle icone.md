@@ -1,3 +1,9 @@
+- [Firefox](#firefox)
+  - [Per cambiare il percorso dell'icona nel file desktop (raccomandato)](#per-cambiare-il-percorso-dellicona-nel-file-desktop-raccomandato)
+  - [Per creare il collegamento](#per-creare-il-collegamento)
+- [Icona alternativa](#icona-alternativa)
+- [Colore alternativo](#colore-alternativo)
+
 ### Firefox
 
 Ci sono due opzioni che puoi scegliere:

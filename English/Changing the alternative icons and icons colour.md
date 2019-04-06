@@ -1,3 +1,9 @@
+- [Firefox](#firefox)
+  - [To change the icon path in the desktop file (recommended)](#to-change-the-icon-path-in-the-desktop-file-recommended)
+  - [To create the symlink](#to-create-the-symlink)
+- [Alternative Icon](#alternative-icon)
+- [Alternative Colour](#alternative-colour)
+
 ### Firefox
 
 There are two options you can choose:
