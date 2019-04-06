@@ -1,5 +1,6 @@
 {
-    "spellright.language": 
+  "markdown.styles": ["/data/Gustavo/GitHub/suru-plus-ubuntu/anteprima.css"],
+  "spellright.language": 
   [
     "en_GB",
     "it_IT"
