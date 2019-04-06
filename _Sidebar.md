@@ -9,16 +9,18 @@
    2. [For Lubuntu users](https://github.com/Bonandry/suru-plus-ubuntu/wiki/For-Lubuntu-users)
    3. [For non-Ubuntu and non-GNOME users](https://github.com/Bonandry/suru-plus-ubuntu/wiki/For-non-Ubuntu-and-non-GNOME-users)
    4. [Uninstall](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Uninstall)
-3. Unknown bugs
+3. Changing icons and folders
+   1. Changing the alternative icons and icons colour
+   2. Changing the folders colour
+4. Unknown bugs
    1. [Snap-built apps](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Snap-built-apps)
    2. [AppImage-built apps](https://github.com/Bonandry/suru-plus-ubuntu/wiki/AppImage-built-apps)
    3. [Hardcoded application icons with ugly name](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Hardcoded-application-icons-with-ugly-name)
-   4. Unattractive icons of Bluetooth Manager, Gigolo, Network Wifi, etc.
-   5. Unrecognised and ugly icons
-      1. Okular icon and other icons
+   4. [Unattractive icons of Bluetooth Manager, Gigolo, Network Wifi, etc.](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Unattractive-icons-of-Bluetooth-Manager,-Gigolo,-Network-Wifi,-etc.)
+   5. Unrecognised and ugly icons (Okular, etc.)
    6. Do you support non-GNOME distros?
-4. Report
-5. Contribution
+5. Report
+6. Contribution
 </details>
 
 <details>
@@ -30,14 +32,16 @@
    2. [Per gli utenti di Lubuntu](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Per-gli-utenti-di-Lubuntu)
    3. [Per gli utenti non-Ubuntu e non-GNOME](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Per-gli-utenti-non-Ubuntu-e-non-GNOME)
    4. [Disinstallazione](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Disinstallazione)
-3. Bug bene conosciuti e sconosciuti
+3. Modifica di icone e cartelle
+    1. Modifica delle icone alternative e del colore delle icone
+    2. Modifica del colore delle cartelle
+4. Bug bene conosciuti e sconosciuti
     1. [App create tramite Snap](https://github.com/Bonandry/suru-plus-ubuntu/wiki/App-create-tramite-Snap)
     2. [App create tramite AppImage](https://github.com/Bonandry/suru-plus-ubuntu/wiki/App-create-tramite-AppImage)
     3. [Icone predefinite delle applicazioni con un nome brutto](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Icone-predefinite-delle-app-con-un-nome-brutto)
-    4. Icone non attraenti di Bluetooth Manager, Gigolo, Network Wifi, ecc.
-    5. Icone non riconosciute e brutte
-       1. Icona Okular e altre icone
+    4. [Icone non attraenti di Bluetooth Manager, Gigolo, Network Wifi, ecc.](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Icone-non-attraenti-di-Bluetooth-Manager,-Gigolo,-Network-Wifi,-ecc.)
+    5. Icone non riconosciute e brutte (Okular, ecc.)
     6. Supporti distribuzioni non-GNOME?
-4. Rapporto
-5. Contributo
+5. Rapporto
+6. Contributo
 </details>
