@@ -1,0 +1,1 @@
+This repository is designed only for Ubuntu, from 18.04 to 19.04 and distributions **with GNOME 3.32**. If you want the support for non-GNOME and non-Ubuntu, please visit [@gusbemacbe](https://github.com/gusbemacbe)’s [Suru++ 25](https://github.com/gusbemacbe/suru-plus).
