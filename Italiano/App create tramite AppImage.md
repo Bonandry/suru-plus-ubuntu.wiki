@@ -1,5 +1,3 @@
-With AppImageLauncher installed, you click an AppImage, it is automatically integrated to `~/Applications`, and desktop files are automatically created into `~/local/share/applications`. But if you modify one of the AppImage-built app desktop file to correct the icon path, AppImageLauncher reverts automatically the desktop file to the original and keeps again the icon path hardcoded. It also removes the option `StartupWMClass`. We recommend you to remove `AppImageLauncher`. 
-
 Con AppImageLauncher installato, quando fai clic su un'AppImage, esso viene automaticamente integrato nella cartella `~/Applicazioni` e i file di configurazione di *desktop* sono automaticamente creati nella cartella `~/local/share/applications`. Ma, se modifichi uno dei file di configurazione di *desktop* dell'app creata tramite AppImage per correggere il percorso dell'icona, AppImageLauncher ripristina automaticamente il file di configurazione di *desktop* per il percorso originale e mantiene nuovamente il percorso dell'icona predefinito. Rimuove anche l'opzione `StartupWMClass`. Ti consigliamo di rimuovere `AppImageLauncher`.
 
 1. Rimuovi `appimagelauncher` nel terminale;
