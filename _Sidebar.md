@@ -11,7 +11,7 @@
    4. [Uninstall](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Uninstall)
 3. Changing icons and folders
    1. [Changing the alternative icons and icons colour](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Changing-the-alternative-icons-and-icons-colour)
-   2. Changing the folders colour
+   2. [Changing the folders colour](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Changing-the-folders-colour)
 4. Unknown bugs
    1. [Snap-built apps](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Snap-built-apps)
    2. [AppImage-built apps](https://github.com/Bonandry/suru-plus-ubuntu/wiki/AppImage-built-apps)
@@ -36,7 +36,7 @@
    4. [Disinstallazione](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Disinstallazione)
 3. Modifica di icone e cartelle
     1. [Modifica delle icone alternative e del colore delle icone](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Modifica-delle-icone-alternative-e-del-colore-delle-icone)
-    2. Modifica del colore delle cartelle
+    2. [Modifica del colore delle cartelle](https://github.com/Bonandry/suru-plus-ubuntu/wiki/Modifica-del-colore-delle-cartelle)
 4. Bug bene conosciuti e sconosciuti
     1. [App create tramite Snap](https://github.com/Bonandry/suru-plus-ubuntu/wiki/App-create-tramite-Snap)
     2. [App create tramite AppImage](https://github.com/Bonandry/suru-plus-ubuntu/wiki/App-create-tramite-AppImage)
