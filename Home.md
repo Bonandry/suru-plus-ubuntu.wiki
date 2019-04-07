@@ -1,7 +1,7 @@
 ### Welcome to Suru++ Ubuntu's Wiki!
 #### Benvenuto al Wiki del Suru++ Ubuntu!
 
-<img src="https://raw.githubusercontent.com/Bonandry/suru-plus-ubuntu/beta/images/Logo%20with%20Title.svg?sanitize=true" alt="Logotype">
+<img src="https://raw.githubusercontent.com/Bonandry/suru-plus-ubuntu/beta/images/Logo%20with%20Title.svg?sanitize=true" alt="Logotype" height="124px">
 
 **English**
 
